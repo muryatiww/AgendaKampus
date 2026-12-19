@@ -29,8 +29,8 @@ HTML, CSS, JavaScript, jQuery, AJAX
 Buka folder di VS Code, klik kanan `index.html`, pilih "Open with Live Server". Perlu internet untuk jQuery.
 
 ## Tautan
-- Website: (isi tautan GitHub Pages)
-- Video tutorial: (isi tautan video)
+- Website: [GitHub Pages](https://muryatiww.github.io/AgendaKampus/)
+- Video tutorial: [Video](https://drive.google.com/file/d/1zqLyjgLlZFzccrAQprvps1wDB-j3USHQ/view?usp=sharing)
 
 ## Screenshot
 ![Desktop](screenshots/desktop.png)
