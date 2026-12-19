@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda Kampus - Informasi Kegiatan dan Event</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#beranda">Agenda Kampus</a>
+  <button id="tombolMenu" aria-label="Buka menu">Menu</button>
+  <nav id="menu">
+    <a href="#agenda">Agenda</a><a href="#daftar">Daftar</a><a href="#peserta">Peserta</a><a href="#kontak">Kontak</a>
+  </nav>
+</header>
+<main>
+  <section id="beranda">
+    <div>
+      <h1>Semua kegiatan kampus di satu papan agenda</h1>
+      <p>Lihat jadwal, lokasi, dan penyelenggara acara, lalu daftar langsung dari halaman ini.</p>
+      <a class="tombol" href="#agenda">Lihat agenda</a>
+    </div>
+    <img src="img/banner.svg" alt="Ilustrasi kalender kegiatan kampus">
+  </section>
+  <section id="agenda">
+    <h2>Agenda kegiatan</h2>
+    <div class="alat">
+      <input id="cari" type="search" placeholder="Cari nama acara" aria-label="Cari acara">
+      <select id="filter" aria-label="Kategori"><option value="Semua">Semua kategori</option></select>
+      <button id="muatUlang">Muat ulang</button>
+    </div>
+    <p id="statusData" role="status">Memuat data acara...</p>
+    <div id="daftarAcara"></div>
+  </section>
+  <section id="daftar">
+    <h2>Formulir pendaftaran</h2>
+    <p>Kolom bertanda * wajib diisi.</p>
+    <form id="form" novalidate>
+      <label>Nama lengkap * <input id="nama"></label>
+      <label>Email * <input id="email" type="email" placeholder="nama@email.com"></label>
+      <label>Nomor telepon * <input id="telepon" type="tel" placeholder="08xxxxxxxxxx"></label>
+      <label>Acara * <select id="acara"><option value="">Pilih acara</option></select></label>
+      <label>Keterangan <textarea id="ket" maxlength="100"></textarea><small id="hitung">0/100</small></label>
+      <button type="submit">Daftar acara</button>
+      <p id="pesan" role="alert"></p>
+    </form>
+  </section>
+  <section id="peserta">
+    <h2>Peserta terdaftar (<span id="jumlah">0</span>)</h2>
+    <div class="gulir">
+      <table>
+        <thead><tr><th>Nama</th><th>Email</th><th>Telepon</th><th>Acara</th><th>Keterangan</th><th>Aksi</th></tr></thead>
+        <tbody id="tabel"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+<footer id="kontak">
+  <p><strong>Agenda Kampus</strong> (data simulasi untuk UAS Pemrograman Web 1)</p>
+  <p>Email: agenda@kampus.example</p>
+  <p>Dewi Nisrina Kamilia, 241091700055</p>
+</footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

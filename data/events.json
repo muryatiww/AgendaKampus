@@ -1,0 +1,38 @@
+[
+  {
+    "nama": "Seminar Keamanan Siber",
+    "kategori": "Seminar",
+    "tanggal": "2027-01-09",
+    "waktu": "09.00 WIB",
+    "lokasi": "Aula Utama",
+    "penyelenggara": "Himpunan Mahasiswa Sistem Informasi",
+    "deskripsi": "Pengenalan ancaman siber dan cara melindungi akun."
+  },
+  {
+    "nama": "Workshop Desain UI/UX",
+    "kategori": "Workshop",
+    "tanggal": "2027-01-16",
+    "waktu": "13.00 WIB",
+    "lokasi": "Lab Komputer 2",
+    "penyelenggara": "UKM Teknologi",
+    "deskripsi": "Praktik membuat rancangan antarmuka aplikasi."
+  },
+  {
+    "nama": "Turnamen Futsal Antarprodi",
+    "kategori": "Olahraga",
+    "tanggal": "2027-01-23",
+    "waktu": "08.00 WIB",
+    "lokasi": "Lapangan Kampus",
+    "penyelenggara": "BEM Kampus",
+    "deskripsi": "Pertandingan persahabatan antar program studi."
+  },
+  {
+    "nama": "Festival Seni Mahasiswa",
+    "kategori": "Seni",
+    "tanggal": "2027-02-06",
+    "waktu": "15.00 WIB",
+    "lokasi": "Halaman Kampus",
+    "penyelenggara": "UKM Seni",
+    "deskripsi": "Penampilan musik, tari, dan pameran karya."
+  }
+]

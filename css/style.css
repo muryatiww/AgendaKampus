@@ -1,0 +1,38 @@
+:root{--biru:#173a8a;--kuning:#ffcc33;--latar:#f3f6fc;--teks:#1c2333}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS",sans-serif;background:var(--latar);color:var(--teks);line-height:1.6}
+header{position:sticky;top:0;z-index:1;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:12px 5%;background:var(--biru)}
+header a{color:#fff;text-decoration:none;margin-right:18px}
+.logo{font-weight:bold;font-size:1.3rem}
+#tombolMenu{display:none}
+section{max-width:1000px;margin:auto;padding:48px 20px;scroll-margin-top:50px}
+#beranda{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+h1{font-size:2.4rem;line-height:1.2;color:var(--biru)}
+img{max-width:100%}
+button,.tombol{background:var(--kuning);border:0;border-radius:6px;padding:10px 16px;font:inherit;font-weight:bold;color:var(--teks);cursor:pointer;text-decoration:none}
+input,select,textarea{width:100%;padding:10px;border:1px solid #9aa5bd;border-radius:6px;font:inherit}
+.alat{display:flex;gap:10px;flex-wrap:wrap}
+.alat>*{flex:1;width:auto}
+article{display:grid;grid-template-columns:90px 1fr;gap:16px;background:#fff;border-radius:8px;margin-bottom:14px;overflow:hidden}
+article.sorot{outline:3px solid var(--kuning)}
+.tanggal{background:var(--biru);color:#fff;text-align:center;padding:16px 4px}
+.tanggal b{display:block;font-size:2rem}
+.isi{padding:12px 12px 16px 0}
+.isi h3{margin:0}
+form{display:grid;gap:14px;background:#fff;padding:20px;border-radius:8px}
+.salah{border:2px solid #c62828}
+.error{color:#c62828}
+.sukses{color:#1b7a36}
+.gulir{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:10px;border-bottom:1px solid #dde3f0;text-align:left}
+footer{background:var(--biru);color:#fff;text-align:center;padding:24px}
+@media(max-width:700px){
+  #tombolMenu{display:block}
+  nav{display:none;width:100%}
+  nav.buka{display:grid;gap:8px;padding-top:10px}
+  #beranda{grid-template-columns:1fr}
+  h1{font-size:1.8rem}
+  article{grid-template-columns:70px 1fr}
+}
